@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Thank You | Radhe Krishna PG{% endblock %}
+{% load static %}
+
+{% block content %}
+    <div class="thank-you-container">
+    <div class="thank-you-card animate__animated animate__zoomIn">
+        <!-- Logo -->
+        <img  class="th_logo" src="{% static 'images/PGLogo2.png' %}" alt="Radhe Krishna PG" class="logo animate__animated animate__bounceIn">
+
+        <!-- Title -->
+        <h1 class="animate__animated animate__fadeInUp">Thank You!</h1>
+        <p class="animate__animated animate__fadeIn animate__delay-1s">
+            Your query has been submitted successfully.  
+            We will get back to you soon.
+        </p>
+
+        <!-- Krishna Graphic -->
+        <img src="{% static 'images/krishna_flute.png' %}" alt="Krishna Flute" class="img-fluid animate__animated animate__pulse animate__infinite">
+
+        <!-- Back to Home Button -->
+        <a href="{% url 'home' %}" class="btn btn-home mt-4 animate__animated animate__fadeInUp animate__delay-2s">Back to Home</a>
+    </div>
+</div>
+
+{% endblock %}

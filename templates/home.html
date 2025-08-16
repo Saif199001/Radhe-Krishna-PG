@@ -1,0 +1,262 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+  Radhe Krishna PG in Laxmi Nagar Delhi | Affordable Rooms for Students & Professionals
+{% endblock %}
+{% block content %}
+  <!-- Banner Header -->
+  <header class="bg-image text-white text-center d-flex align-items-center justify-content-center">
+    <div class="bg-dark bg-opacity-50 w-100 h-100 d-flex align-items-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold"><span id="typed-text"></span></h1>
+        <h3 data-aos="fade-up" data-aos-delay="100">Fully Furnished • Clean • Near Metro Station Gate No 4</h3>
+        <h4 class="mb-4" data-aos="fade-up" data-aos-delay="200">Located in the Heart for students - <strong>Delhi - Luxmi Nagar</strong></h4>
+        <a href="#contact" class="btn btn-warning btn-lg px-4" data-aos="fade-up" data-aos-delay="300">Book Your Stay</a>
+      </div>
+    </div>
+  </header>
+  <!-- ROOM OPTIONS -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4" data-aos="fade-up" data-aos-duration="1000">Available All Kinds of Room Options</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <img src="{% static 'images/pgweb3.png' %}" class="card-img-top" alt="Single Room" />
+            <div class="card-body" style="background-color: rgb(209, 6, 74);">
+              <h5 class="card-title">Single Sharing</h5>
+              <p>Spacious rooms with all amenities.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <img src="{% static 'images/peweb4.jpeg' %}" class="card-img-top" alt="Double Room" />
+            <div class="card-body" style="background-color: rgb(209, 6, 74);">
+              <h5 class="card-title">Double Sharing</h5>
+              <p>Affordable and comfortable for 2 people.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <img src="{% static 'images/pgweb5.jpeg' %}" class="card-img-top" alt="Triple Room" />
+            <div class="card-body" style="background-color: rgb(209, 6, 74);">
+              <h5 class="card-title">Triple Sharing</h5>
+              <p>Budget-friendly option for groups.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Facilities Section -->
+  <section class="py-5 bg-light">
+    <h2 class="section-title">Our Facilities</h2>
+
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="facility-card">
+            <i class="bi bi-wifi facility-icon"></i>
+            <div class="facility-title">Free Wi-Fi</div>
+            <div class="facility-desc">High-speed internet for all residents.</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="facility-card">
+            <i class="fas fa-utensils facility-icon"></i>
+            <div class="facility-title">Healthy Meals</div>
+            <div class="facility-desc">Delicious and nutritious meals.</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="facility-card">
+            <i class="fas fa-tshirt facility-icon"></i>
+            <div class="facility-title">Laundry Service</div>
+            <div class="facility-desc">High-Quality Laundry Service</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="facility-card">
+            <i class="bi bi-shield-lock facility-icon"></i>
+            <div class="facility-title">Secure Premises</div>
+            <div class="facility-desc">CCTV and 24x7 security.</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="facility-card">
+            <i class="fas fa-broom facility-icon"></i>
+            <div class="facility-title">Daily Cleaning</div>
+            <div class="facility-desc">Daily cleaning of all rooms.</div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="facility-card">
+            <i class="bi bi-house-door facility-icon"></i>
+            <div class="facility-title">Spacious Rooms</div>
+            <div class="facility-desc">Fully furnished and clean rooms.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Swiper Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+  <!-- ABOUT US SECTION -->
+  <section id="about" class="py-5 bg-light" data-aos="fade-up" data-aos-duration="3000">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Image -->
+        <div class="col-lg-5 mb-4 mb-lg-0">
+          <img src="{% static 'images/pgweb6.jpg' %}" alt="About Radhe Krishna PG" class="img-fluid rounded shadow" />
+        </div>
+
+        <!-- Text -->
+        <div class="col-lg-7">
+          <h2 class="fw-bold mb-3">About <span style="color: rgb(209, 6, 74);">Radhe Krishna PG</span></h2>
+          <p class="text-muted">Welcome to Radhe Krishna PG — your perfect blend of comfort, convenience, and affordability. We provide a safe, homely, and well-maintained environment for students and working professionals.</p>
+          <p class="text-muted">Located in a prime area with easy access to public transport, markets, and essential facilities, our PG ensures you enjoy a hassle-free stay with all the amenities you need.</p>
+
+          <!-- Highlights -->
+          <div class="row mt-4">
+            <div class="col-sm-6 mb-3">
+              <div class="d-flex align-items-start">
+                <i class="bi bi-house-heart-fill facility-icon fs-3 me-3"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Comfortable Rooms</h6>
+                  <small class="text-muted">Spacious, clean & fully furnished rooms.</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 mb-3">
+              <div class="d-flex align-items-start">
+                <i class="bi bi-wifi facility-icon fs-3 me-3"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Free High-Speed WiFi</h6>
+                  <small class="text-muted">Stay connected 24×7 without limits.</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 mb-3">
+              <div class="d-flex align-items-start">
+                <i class="bi bi-shield-check facility-icon fs-3 me-3"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Safe & Secure</h6>
+                  <small class="text-muted">CCTV & round-the-clock security.</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 mb-3">
+              <div class="d-flex align-items-start">
+                <i class="bi bi-geo-alt-fill facility-icon fs-3 me-3"></i>
+                <div>
+                  <h6 class="fw-bold mb-1">Prime Location</h6>
+                  <small class="text-muted">Close to colleges, offices & markets.</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-5 bg-light" id="testimonials">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">What Our Guests Say</h2>
+
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <!-- Testimonial 1 -->
+          <div class="card swiper-slide">
+            <div class="card shadow border-0 p-4 text-center">
+              <img src="https://i.pravatar.cc/60?img=6" class="rounded-circle mx-auto mb-3" alt="User" />
+              <h5 class="fw-bold">Amit Sharma</h5>
+              <p class="text-muted small">Student</p>
+              <p class="fst-italic">"Radhe Krishna PG feels just like home! Clean rooms, friendly staff, and great food."</p>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="card swiper-slide">
+            <div class="card shadow border-0 p-4 text-center">
+              <img src="https://i.pravatar.cc/60?img=9" class="rounded-circle mx-auto mb-3" alt="User" />
+              <h5 class="fw-bold">Priya Verma</h5>
+              <p class="text-muted small">Working Professional</p>
+              <p class="fst-italic">"Peaceful stay with all modern facilities. Highly recommended for girls."</p>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="card swiper-slide">
+            <div class="card shadow border-0 p-4 text-center">
+              <img src="https://i.pravatar.cc/60?img=8" class="rounded-circle mx-auto mb-3" alt="User" />
+              <h5 class="fw-bold">Rohit Singh</h5>
+              <p class="text-muted small">Intern</p>
+              <p class="fst-italic">"Affordable rent, neat rooms, and amazing home-cooked meals every day!"</p>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="card swiper-slide">
+            <div class="card shadow border-0 p-4 text-center">
+              <img src="https://i.pravatar.cc/60?img=10" class="rounded-circle mx-auto mb-3" alt="User" />
+              <h5 class="fw-bold">Sameer Sexena</h5>
+              <p class="text-muted small">Student</p>
+              <p class="fst-italic">"Radhe Krishna PG is a great place to stay. The rooms are clean, the staff is friendly, and the food is delicious."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Swiper Pagination & Navigation -->
+        <div class="swiper-pagination mt-3"></div>
+      </div>
+    </div>
+  </section>
+  <!-- CTA Section -->
+  <section class="ctabanner py-5 text-white" id="cta">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text -->
+        <div class="col-lg-6 mb-4 mb-lg-0" style="z-index: 1;">
+          <h2 class="fw-bold cta-h" style="color: rgb(209, 6, 74);">Looking for a Comfortable PG Stay?</h2>
+          <p class="lead cta-p" style="color: rgb(209, 6, 74);">Join Radhe Krishna PG and enjoy homely comfort with modern facilities. Fill the form to know more!</p>
+        </div>
+
+        <!-- Query Form -->
+        <div class="col-lg-6">
+          <div class="card border-0 bg-white bg-opacity-25" style="z-index: 1;">
+            <div class="card-body p-4 text-white">
+              <h5 class="fw-bold mb-3" style="color: rgb(209, 6, 74);">Send Your Query</h5>
+              <form method="post" action="{% url 'query' %}">
+                {% csrf_token %}
+                <div class="mb-3">
+                  <label for="name" class="form-label" style="color: rgb(209, 6, 74);">Full Name</label>
+                  <input type="text" class="form-control bg-transparent text-white border-white" name="name" placeholder="Your Name" />
+                </div>
+                <div class="mb-3">
+                  <label for="phone" class="form-label" style="color: rgb(209, 6, 74);">Phone Number</label>
+                  <input type="tel" class="form-control bg-transparent text-white border-white" name="phone" placeholder="+91 XXXXXXXXXX" />
+                </div>
+                <div class="mb-3">
+                  <label for="query" class="form-label" style="color: rgb(209, 6, 74);">Your Message</label>
+                  <textarea class="form-control bg-transparent text-white border-white" name="message" rows="3" placeholder="Write your query..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-warning w-100">Submit</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

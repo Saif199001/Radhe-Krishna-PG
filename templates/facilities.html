@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+  Facilities - Radhe Krishna PG
+{% endblock %}
+{% block content %}
+  <header class="bg-dark text-white text-center py-5">
+    <h1 class="fw-bold" data-aos="fade-down">Our Facilities</h1>
+    <p data-aos="fade-up">We provide the best services to make your stay comfortable and hassle-free</p>
+  </header>
+
+  <div class="container py-5">
+    <!-- Desktop Grid -->
+    <div class="row g-4 desktop-grid">
+      <!-- Facility -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="facility_card text-center">
+          <div class="facility-icon-wrapper">
+            <i class="bi bi-basket facility_icon"></i>
+          </div>
+          <h4 class="mt-3">Laundry Service</h4>
+          <p>We offer regular laundry pickup and delivery so you can focus on your work or studies. Clothes are washed, dried, and neatly folded with care.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="facility_card text-center">
+          <div class="facility-icon-wrapper">
+            <i class="bi bi-egg-fried facility_icon"></i>
+          </div>
+          <h4 class="mt-3">Food & Meals</h4>
+          <p>Nutritious breakfast, lunch, and dinner served daily. Our meals are freshly prepared with hygiene and quality in mind.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+        <div class="facility_card text-center">
+          <div class="facility-icon-wrapper">
+            <i class="fas fa-broom facility_icon"></i>
+          </div>
+          <h4 class="mt-3">Daily Cleaning</h4>
+          <p>Our housekeeping team ensures rooms, bathrooms, and common areas are cleaned every day for a fresh and healthy environment.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="400">
+        <div class="facility_card text-center">
+          <div class="facility-icon-wrapper">
+            <i class="bi bi-wifi facility_icon"></i>
+          </div>
+          <h4 class="mt-3">High-Speed WiFi</h4>
+          <p>Stay connected with our high-speed internet service, perfect for working from home, studying, or streaming your favorite shows.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="500">
+        <div class="facility_card text-center">
+          <div class="facility-icon-wrapper">
+            <i class="bi bi-droplet facility_icon"></i>
+          </div>
+          <h4 class="mt-3">24/7 Water Supply</h4>
+          <p>We provide round-the-clock water availability so you never have to worry about shortages, even during peak hours.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="600">
+        <div class="facility_card text-center">
+          <div class="facility-icon-wrapper">
+            <i class="bi bi-shield-lock facility_icon"></i>
+          </div>
+          <h4 class="mt-3">24/7 Security</h4>
+          <p>Your safety is our priority. We have CCTV surveillance and on-site staff available at all times for complete peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}

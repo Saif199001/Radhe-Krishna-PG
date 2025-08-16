@@ -1,0 +1,266 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Fira Sans Condensed', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bi-envelope-fill {
+  color: #fff;
+}
+
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  margin-left: 15px;
+}
+
+.bg-image {
+  width: 100%;
+  height: 100vh
+}
+
+.bg-dark-nav {
+  background-color: rgb(209, 6, 74);
+}
+
+.img-fluid-nav {
+  width: 70px;
+  height: 70px;
+}
+
+header.bg-image {
+  animation: bgSlide 15s infinite;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.btn-warning {
+  background-color: rgb(209, 6, 74);
+  color: #fff;
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: rgb(150, 63, 92);
+  color: #fff;
+  border: none;
+}
+
+
+@keyframes bgSlide {
+  0% {
+    background-image: url('/static/images/pgweb1.png');
+  }
+
+  33% {
+    background-image: url('/static/images/pgweb2.png');
+  }
+
+  66% {
+    background-image: url('/static/images/pgweb3.png');
+  }
+
+  100% {
+    background-image: url('/static/images/pgweb1.png');
+  }
+}
+
+.swiper-slide {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 20px 0;
+  color: #444;
+}
+
+.swiper {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding-bottom: 40px;
+}
+
+.facility-card {
+  padding: 30px 20px;
+  text-align: center;
+  border: 2px solid rgb(209, 6, 74);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.facility-card:hover {
+  transform: translateY(-5px);
+}
+
+.facility-icon {
+  font-size: 3rem;
+  color: rgb(0, 0, 0);
+  margin-bottom: 15px;
+}
+
+.facility-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.facility-desc {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  h1#typed-text {
+    font-size: 2rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+}
+
+.facility_card {
+  border-radius: 15px;
+  padding: 25px;
+  background: #fff;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.facility_card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.facility-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #a042c5, #ca0c45);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.facility_icon {
+  font-size: 2rem;
+  color: #fff;
+}
+
+.thank-you-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.thank-you-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+}
+
+.th_logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.btn-home {
+  background-color: #ff6f61;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 30px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+  background-color: #e55d4f;
+}
+/* Floating icons container */
+.floating-icons {
+    position: fixed;
+    top: 160px; /* Adjust to be below navbar */
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+}
+
+/* General button style */
+.float-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+/* WhatsApp button */
+.whatsapp-float {
+    background-color: #25d366;
+}
+.whatsapp-float:hover {
+    background-color: #1eb346;
+}
+
+/* Call button */
+.call-float {
+    background-color: #ff6f61;
+}
+.call-float:hover {
+    background-color: #e55d4f;
+}
+
+/* Icon styling */
+.float-btn i {
+    font-size: 20px;
+}
+
+.ctabanner{
+  background-image: url('../static/images/pgbannercta.png');
+  background-size: cover;
+  background-position: center;
+  height:100%;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-h{
+  font-size: 50px;
+  font-style: italic;
+}
+.cta-p{
+  font-size: 25px;
+  font-weight: bolder;
+}

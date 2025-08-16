@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}
+  Rooms - Radhe Krishna PG
+{% endblock %}
+{% block content %}
+  <!-- Header -->
+<header class="bg-dark text-white text-center py-4">
+  <h1 class="fw-bold">Our Rooms</h1>
+  <p>Comfortable & Affordable Accommodation</p>
+</header>
+
+<!-- Rooms Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Single Sharing Room -->
+      <div class="col-md-4">
+        <div class="card room-card shadow-sm">
+          <img src="{% static 'images/pgroom1.png' %}" class="card-img-top" alt="Single Room">
+          <div class="card-body">
+            <h5 class="card-title">Single Sharing Room</h5>
+            <p class="card-text"><i class="bi bi-currency-rupee"></i> 10,000 / month</p>
+            <ul class="list-unstyled">
+              <li><i class="bi bi-wifi me-2"></i>Free Wi-Fi</li>
+              <li><i class="bi bi-thermometer-half me-2"></i>AC Available</li>
+              <li><i class="fas fa-utensils me-2"></i>Healthy Meal</li>
+              <li><i class="bi bi-cup-hot me-2"></i>24/7 Water</li>
+            </ul>
+            <a href="#" class="btn btn-warning w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Double Sharing Room -->
+      <div class="col-md-4">
+        <div class="card room-card shadow-sm">
+          <img src="{% static 'images/pgroom2.png' %}" class="card-img-top" alt="Double Room">
+          <div class="card-body">
+            <h5 class="card-title">Double Sharing Room</h5>
+            <p class="card-text"><i class="bi bi-currency-rupee"></i> 7,500 / month</p>
+            <ul class="list-unstyled">
+              <li><i class="bi bi-wifi me-2"></i>Free Wi-Fi</li>
+              <li><i class="bi bi-thermometer-half me-2"></i>AC Available</li>
+              <li><i class="fas fa-utensils me-2"></i>Healthy Meal</li>
+              <li><i class="bi bi-cup-hot me-2"></i>24/7 Water</li>
+            </ul>
+            <a href="#" class="btn btn-warning w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Triple Sharing Room -->
+      <div class="col-md-4">
+        <div class="card room-card shadow-sm">
+          <img src="{% static 'images/pgroom3.jpeg' %}" class="card-img-top" alt="Triple Room">
+          <div class="card-body">
+            <h5 class="card-title">Triple Sharing Room</h5>
+            <p class="card-text"><i class="bi bi-currency-rupee"></i> 6,000 / month</p>
+            <ul class="list-unstyled">
+              <li><i class="bi bi-wifi me-2"></i>Free Wi-Fi</li>
+              <li><i class="bi bi-thermometer-half me-2"></i>AC Available</li>
+              <li><i class="fas fa-utensils me-2"></i>Healthy Meal</li>
+              <li><i class="bi bi-cup-hot me-2"></i>24/7 Water</li>
+            </ul>
+            <a href="#" class="btn btn-warning w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}
